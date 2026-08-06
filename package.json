@@ -1,0 +1,15 @@
+{
+  "name": "jsonl-shard-splitter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Byte-balanced JSONL shard splitter built with Node.js built-ins and erasable TypeScript.",
+  "author": "Niels Hofmann",
+  "license": "MIT",
+  "bin": {
+    "jsplit": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
