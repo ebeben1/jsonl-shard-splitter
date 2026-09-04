@@ -10,6 +10,7 @@
     "jsplit": "./src/cli.ts"
   },
   "scripts": {
+    "check": "node --experimental-strip-types --check src/split.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/split.test.ts",
     "test": "node --experimental-strip-types --test tests/*.test.ts"
   }
 }
